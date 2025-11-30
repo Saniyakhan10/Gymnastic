@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gymnastic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Montserrat", sans-serif;
+        }
+        
+        body {
+            overflow-x: hidden;
+        }
+        
+        .parent1 {
+            display: flex;
+            width: 100%;
+            height: auto;
+        }
+        
+        .parent2 {
+            width: 45%;
+            height: 49rem;
+            background-color: #334456;
+        }
+        
+        .parent3 {
+            width: 55%;
+            height: 49rem;
+            background-color: #FFFFFF;
+            position: relative;
+        }
+        
+        .parent3 img {
+            position: relative;
+            top: 7rem;
+            height: 43.7rem;
+        }
+        
+        .parent3 .child3 {
+            position: absolute;
+            top: 25rem;
+            right: 13rem;
+            gap: 1rem;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .child3 i {
+            font-size: 1.8rem;
+            color: #334456;
+            transition: transform 0.3s ease, color 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .child3 i:hover {
+            color: #FF97BA;
+        }
+        
+        .parent2 h3 {
+            color: #FF97BA;
+            font-size: 1.8rem;
+            position: relative;
+            top: 3rem;
+            left: 12rem;
+        }
+        
+        .parent2 h1 {
+            color: white;
+            font-size: 8rem;
+            position: relative;
+            top: 8.3rem;
+            left: 12.3rem;
+            z-index: 10;
+        }
+        
+        .parent2 #classes {
+            color: #FFFFFF;
+            font-size: 3.6rem;
+            position: relative;
+            top: 8.5rem;
+            left: 13rem;
+            z-index: 10;
+            font-weight: 700;
+        }
+        
+        .child1 {
+            background-color: #FFFFFF;
+            width: 25rem;
+            height: 8.8rem;
+            position: relative;
+            left: 18rem;
+            top: 11rem;
+            z-index: 3;
+        }
+        
+        .child1 #text1 {
+            padding: 25px 35px;
+            font-weight: 700;
+            font-size: 1.4rem;
+        }
+        
+        .child2 {
+            background-color: #FF97BA;
+            width: 14rem;
+            height: 4rem;
+            position: relative;
+            left: 13rem;
+            top: 11rem;
+        }
+        
+        .child2 #text2 {
+            display: flex;
+            justify-content: center;
+            padding: 15px 0;
+            color: #FFFFFF;
+            font-weight: 800;
+            font-size: 1.6rem;
+        }
+        
+        footer {
+            height: 11.8rem;
+            background-color: #141420;
+            position: relative;
+        }
+        
+        .parent4 {
+            display: flex;
+            gap: 2.5rem;
+            max-width: 80%;
+            padding: 0px 50px;
+            position: relative;
+            top: 3.9rem;
+            left: 11rem;
+            color: white;
+        }
+        
+        .box1 {
+            display: flex;
+            gap: 1.3rem;
+            align-items: center;
+        }
+        
+        .box1 h1 {
+            font-size: 3.3rem;
+        }
+        
+        .parent6 {
+            display: flex;
+            gap: 10rem;
+            position: absolute;
+            top: 9rem;
+            left: 17.7rem;
+        }
+        
+        footer .parent6 .line1 {
+            width: 17rem;
+            height: 5px;
+            background-color: #334456;
+        }
+        
+        footer .parent6 .line2 {
+            width: 17rem;
+            height: 5px;
+            background-color: #334456;
+            position: relative;
+            right: 0.5rem;
+        }
+        
+        footer .parent6 .line3 {
+            width: 17rem;
+            height: 5px;
+            background-color: #334456;
+            position: relative;
+            right: 2.7rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="parent1">
+        <div class="parent2">
+            <h3>Cult.Fit</h3>
+            <h1>Gymnastic</h1>
+            <h2 id="classes">classes everywhere</h2>
+            <div class="child1">
+                <h2 id="text1">Popular for promoting physical fitness and body coordination</h2>
+            </div>
+            <div class="child2">
+                <h2 id="text2">Start Now</h2>
+            </div>
+        </div>
+        <div class="parent3"><img src="imgi_1_56-header.jpeg" alt="">
+            <div class="child3">
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="parent4">
+            <div class="box1">
+                <h1>1.</h1>
+                <p>Gymnastics is a full-body workout that improves strength, flexibility, balance, and coordination.</p>
+                <div class="line"></div>
+            </div>
+
+            <div class="box1">
+                <h1>2.</h1>
+                <p>Athletes must learn movements and techniques, which promote cognitive development.</p>
+                <div class="line"></div>
+            </div>
+
+            <div class="box1">
+                <h1>3.</h1>
+                <p>Gymnastics is often practiced in a group, encouraging social interaction and teamwork.</p>
+                <div class="line"></div>
+            </div>
+
+        </div>
+        <div class="parent6">
+            <div class="line1"></div>
+            <div class="line2" id="l1"></div>
+            <div class="line3" id="l2"></div>
+        </div>
+    </footer>
+</body>
+
+</html>
